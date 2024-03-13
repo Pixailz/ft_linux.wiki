@@ -89,7 +89,7 @@
 ||✔️|Texinfo|6.0|7.1|
 ||✔️|TimeZone Data|2015f|2024a|
 ||✔️|Udevlfs Tarball|20140408|20230818|
-||✔️|Utillinux|2.27|2.40|
+||✔️|Utillinux|2.27|2.39.3|
 ||✔️|Vim|7.4|9.1.0148|
 ||✔️|XML:Parser|2.44|2.47|
 ||✔️|XzUtils|5.2.1|5.6.0|
