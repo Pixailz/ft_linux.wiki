@@ -1,14 +1,3 @@
-
-🟢 = Installed
-
-🔴 = Not installed
-
-⚫ = Not planned
-
-✔️ = Required
-
-❌ = Not required
-
 |Required|Name|Required version|Installed version|
 |:-:|:-:|:-:|:-:|
 |✔️|Acl|2.2.52|2.3.2|
